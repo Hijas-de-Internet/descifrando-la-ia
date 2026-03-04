@@ -1,0 +1,989 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Guía educativa sobre inteligencia artificial con perspectiva crítica y latinoamericana">
+      
+      
+        <meta name="author" content="Hijas de Internet">
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>1. Qué es la IA - Descifrando la IA</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#descifrando-la-inteligencia-artificial-conceptos-basicos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Descifrando la IA" class="md-header__button md-logo" aria-label="Descifrando la IA" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19 1-1.26 2.75L15 5l2.74 1.26L19 9l1.25-2.74L23 5l-2.75-1.25M9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5M19 15l-1.26 2.74L15 19l2.74 1.25L19 23l1.25-2.75L23 19l-2.75-1.26"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Descifrando la IA
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Qué es la IA
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Descifrando la IA" class="md-nav__button md-logo" aria-label="Descifrando la IA" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19 1-1.26 2.75L15 5l2.74 1.26L19 9l1.25-2.74L23 5l-2.75-1.25M9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5M19 15l-1.26 2.74L15 19l2.74 1.25L19 23l1.25-2.75L23 19l-2.75-1.26"/></svg>
+
+    </a>
+    Descifrando la IA
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Qué es la IA
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Qué es la IA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-la-inteligencia-artificial" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la Inteligencia Artificial?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-funciona-el-aprendizaje-de-maquina-machine-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Cómo Funciona el Aprendizaje de Máquina? (Machine Learning)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="¿Cómo Funciona el Aprendizaje de Máquina? (Machine Learning)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-datos-la-materia-prima" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Datos (la materia prima)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-algoritmo-la-receta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Algoritmo (la receta)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-entrenamiento-la-practica" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Entrenamiento (la práctica)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-validacion-el-examen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Validación (el examen)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-fine-tuning-la-especializacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Fine-tuning (la especialización)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-inferencia-la-aplicacion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Inferencia (la aplicación)
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-funciona-el-aprendizaje-profundo-deep-learning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Cómo Funciona el Aprendizaje Profundo? (Deep Learning)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-la-inteligencia-artificial-generativa-generative-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es la Inteligencia Artificial Generativa? (Generative AI)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-funcionan-los-modelos-de-lenguaje-de-gran-tamano" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Cómo Funcionan los Modelos de Lenguaje de Gran Tamaño?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="¿Cómo Funcionan los Modelos de Lenguaje de Gran Tamaño?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cotorros-estocasticos-stochastic-parrots" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        "Cotorros estocásticos" (Stochastic Parrots)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alineacion-como-se-hacen-utiles-y-seguros-los-llms" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alineación: cómo se hacen útiles (y seguros) los LLMs
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ia-agentica-agentic-ai" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        IA Agéntica (Agentic AI)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#y-ahora-que-de-entender-la-ia-a-cuestionar-sus-impactos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Y ahora qué? De entender la IA a cuestionar sus impactos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="descifrando-la-inteligencia-artificial-conceptos-basicos">Descifrando la Inteligencia Artificial: conceptos básicos<a class="headerlink" href="#descifrando-la-inteligencia-artificial-conceptos-basicos" title="Permanent link">&para;</a></h1>
+<p>Hoy, usamos tecnologías de Inteligencia Artificial (IA) todos los días. Las redes sociales (TikTok, Instagram, Facebook) usan algoritmos de IA para decidir qué contenido mostrar. Netflix y Spotify aprenden de las series y películas que vemos.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Google Maps predice tráfico con datos de millones de teléfonos.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup> Los filtros de Snapchat e Instagram usan visión por computadora para identificar los rasgos faciales en tiempo real, lo que les permite aplicar con precisión máscaras y efectos digitales en tu rostro. <sup id="fnref2:3"><a class="footnote-ref" href="#fn:3">3</a></sup> </p>
+<p>En este módulo, podrás entender qué es la Inteligencia Artificial, cómo funcionan las tecnologías detrás de ellas y profundizar sobre los modelos de lenguaje y otros conceptos clave que es necesario entender cuando usamos herramientas de IA. El principal objetivo es entender que la IA no es magia, es un conjunto de tecnologías que funcionan con matemáticas y modelos estadísticos que todas y todos tenemos la capacidad de entender. </p>
+<p><img alt="La IA no es magia" src="../images/00_Magia.png" /></p>
+<h2 id="que-es-la-inteligencia-artificial">¿Qué es la Inteligencia Artificial?<a class="headerlink" href="#que-es-la-inteligencia-artificial" title="Permanent link">&para;</a></h2>
+<p>La inteligencia artificial es el desarrollo de sistemas informáticos capaces de realizar tareas asociadas a funciones cognitivas humanas: interpretar el habla, identificar patrones, hacer predicciones y resolver problemas.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup> Se compone de varias tecnologías, como el aprendizaje de máquina (Machine Learning) y el aprendizaje profundo (Deep Learning), que permiten a las computadoras aprender de datos y hacer predicciones o tomar decisiones basadas en ellos.</p>
+<p><img alt="La jerarquía de la Inteligencia Artificial: diagrama de círculos concéntricos mostrando IA, Machine Learning, Deep Learning e IA generativa" src="../images/01_JerarquiaIA.png" /></p>
+<h2 id="como-funciona-el-aprendizaje-de-maquina-machine-learning">¿Cómo Funciona el Aprendizaje de Máquina? (Machine Learning)<a class="headerlink" href="#como-funciona-el-aprendizaje-de-maquina-machine-learning" title="Permanent link">&para;</a></h2>
+<p>El aprendizaje automático es la principal tecnología detrás de lo que conocemos como Inteligencia Artificial. En realidad es una rama de las ciencias de la computación que busca desarrollar algoritmos que aprenden de datos sin programación explícita <sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup>. Para que este proceso ocurra, necesitamos combinar varios elementos clave:</p>
+<h4 id="1-datos-la-materia-prima">1. Datos (la materia prima)<a class="headerlink" href="#1-datos-la-materia-prima" title="Permanent link">&para;</a></h4>
+<p>Un modelo de aprendizaje automático necesita miles o millones de ejemplos para aprender. <sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup> Para entrenar un modelo de aprendizaje supervisado que aprenda a reconocer gatos, se necesitan miles de fotos de gatos. Aquí es importante preguntarnos, ¿quién genera estos datos? ¿quién los sistematiza? ¿qué historias se cuentan a partir de ellos? </p>
+<details class="tip" open="open">
+<summary>Escucha: Datos y políticas públicas</summary>
+<p>Si quieres saber más sobre la importancia de los datos y su impacto en la toma de decisiones, escucha el episodio de Hijas de Internet con @tacosdedatos sobre la datos y políticas públicas.</p>
+<p><iframe src="https://creators.spotify.com/pod/profile/hijas-de-internet/embed/episodes/T3-EP-6--Datos-y-polticas-pblicas-e1alhpe/a-a6uv6rb" height="102px" width="400px" frameborder="0" scrolling="no"></iframe></p>
+</details>
+<h4 id="2-algoritmo-la-receta">2. Algoritmo (la receta)<a class="headerlink" href="#2-algoritmo-la-receta" title="Permanent link">&para;</a></h4>
+<p>Un algoritmo es un conjunto de reglas matemáticas que le dice al modelo cómo procesar datos y encontrar patrones <sup id="fnref:7"><a class="footnote-ref" href="#fn:7">7</a></sup>. En la programación tradicional, los humanos escribimos instrucciones explícitas (si pasa A, haz B). El aprendizaje automático cambia esto: en lugar de darle las reglas a la computadora, le damos datos y dejamos que los algoritmos descubran los patrones por sí mismos para realizar predicciones o tomar decisiones sin ser programado para cada escenario específico.<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">8</a></sup></p>
+<p>Existen distintos tipos de algoritmos de aprendizaje, y la elección depende de la tarea y los datos disponibles:</p>
+<ul>
+<li><strong>Supervisado:</strong> El modelo aprende de datos etiquetados de ejemplos donde ya conocemos la respuesta correcta.<sup id="fnref:9"><a class="footnote-ref" href="#fn:9">9</a></sup> Por ejemplo, miles de fotos ya clasificadas como "gato" o "perro". El modelo aprende a asociar las características de la imagen con la etiqueta correcta.</li>
+<li><strong>No supervisado:</strong> El modelo encuentra patrones sin etiquetas.<sup id="fnref:10"><a class="footnote-ref" href="#fn:10">10</a></sup> Aquí el algoritmo descubre por sí mismo agrupaciones o estructuras en los datos. Por ejemplo, los sistemas de recomendación que sugerir productos, películas o música mediante el análisis del comportamiento de los usuarios.</li>
+<li><strong>Por refuerzo:</strong> El modelo aprende por prueba y error, recibiendo recompensas cuando acierta y penalizaciones cuando se equivoca.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11">11</a></sup> Así se entrenó <a href="https://es.wikipedia.org/wiki/AlphaGo">AlphaGo</a> para jugar Go.</li>
+</ul>
+<h4 id="3-entrenamiento-la-practica">3. Entrenamiento (la práctica)<a class="headerlink" href="#3-entrenamiento-la-practica" title="Permanent link">&para;</a></h4>
+<p>Así como una persona aprende con la práctica, un modelo prueba una y otra vez con los datos, ajustándose cuando se equivoca. <sup id="fnref:12"><a class="footnote-ref" href="#fn:12">12</a></sup> Es como estudiar para un examen con tarjetas didácticas, pero haciendo millones de repeticiones. Durante el entrenamiento, el modelo ajusta millones de parámetros internos (llamados "pesos") hasta minimizar sus errores. El tipo de entrenamiento depende del algoritmo: en el supervisado, el modelo compara sus predicciones con las respuestas correctas; en el no supervisado, busca patrones y agrupaciones; en el de refuerzo, optimiza una función de recompensa.</p>
+<h4 id="4-validacion-el-examen">4. Validación (el examen)<a class="headerlink" href="#4-validacion-el-examen" title="Permanent link">&para;</a></h4>
+<p>Una vez entrenado, el modelo se prueba con datos que nunca ha visto antes para verificar si realmente aprendió patrones generalizables o solo memorizó los ejemplos de entrenamiento. <sup id="fnref:13"><a class="footnote-ref" href="#fn:13">13</a></sup> Un modelo que solo memoriza (lo que se llama <a href="https://es.wikipedia.org/wiki/Sobreajuste">sobreajuste</a> u <em>overfitting</em>) puede tener un rendimiento perfecto con sus datos de entrenamiento pero fallar con datos nuevos. La validación funciona como un examen sorpresa, si el modelo realmente aprendió, puede responder preguntas que nunca ha visto antes.</p>
+<h4 id="5-fine-tuning-la-especializacion">5. Fine-tuning (la especialización)<a class="headerlink" href="#5-fine-tuning-la-especializacion" title="Permanent link">&para;</a></h4>
+<p>Un modelo pre-entrenado tiene conocimiento general, pero no necesariamente hace bien una tarea específica. El <em>fine-tuning</em> (o refinamiento) es el proceso de tomar ese modelo general y adaptarlo con datos especializados, sin tener que entrenarlo desde cero <sup id="fnref:14"><a class="footnote-ref" href="#fn:14">14</a></sup>.  Por ejemplo, un modelo de visión por computadora entrenado para reconocer objetos generales puede refinarse con imágenes médicas para detectar tumores. Un modelo de texto general puede refinarse con documentos legales para asistir abogados. En lugar de construir un modelo desde cero para cada tarea, lo que requeriría millones de datos y mucho cómputo, el fine-tuning permite reutilizar el conocimiento previo y especializarlo con menos recursos.</p>
+<h4 id="6-inferencia-la-aplicacion">6. Inferencia (la aplicación)<a class="headerlink" href="#6-inferencia-la-aplicacion" title="Permanent link">&para;</a></h4>
+<p>Cuando el modelo ya entrenado aplica lo aprendido a datos nuevos. Cada vez que un modelo de IA clasifica una imagen, traduce un texto o genera una respuesta, está haciendo <em>inferencia</em>n No está aprendiendo nada nuevo, está usando lo que ya aprendió <sup id="fnref:15"><a class="footnote-ref" href="#fn:15">15</a></sup>.  </p>
+<h2 id="como-funciona-el-aprendizaje-profundo-deep-learning">¿Cómo Funciona el Aprendizaje Profundo? (Deep Learning)<a class="headerlink" href="#como-funciona-el-aprendizaje-profundo-deep-learning" title="Permanent link">&para;</a></h2>
+<p>El aprendizaje profundo es un subconjunto del aprendizaje automático (<em>Machine Learning</em>) que se basa en redes neuronales artificiales.<sup id="fnref:16"><a class="footnote-ref" href="#fn:16">16</a></sup> Estas redes están inspiradas en cómo funcionan las neuronas del cerebro humano, representadas por nodos y conexiones entre ellos. <sup id="fnref:18"><a class="footnote-ref" href="#fn:18">18</a></sup></p>
+<p><img alt="Diagrama de una red neuronal artificial mostrando capas de entrada, ocultas y de salida" src="../images/02_RedesNeuronales.png" /></p>
+<p>La palabra "profundo" significa que tiene muchas capas ocultas (decenas, cientos o miles). Cada capa transforma los datos un poco más, descubriendo patrones cada vez más complejos.<sup id="fnref2:18"><a class="footnote-ref" href="#fn:18">18</a></sup> En la práctica, una red neuronal está organizada en tres tipos de capas:</p>
+<ol>
+<li><strong>Capa de entrada:</strong> Recibe los datos crudos (una imagen, un texto convertido en números, una tabla de datos)</li>
+<li><strong>Capas ocultas:</strong> Aquí ocurre el procesamiento. Cada capa aprende patrones progresivamente más complejos. Por ejemplo, en reconocimiento de imágenes: la primera capa detecta bordes y líneas, la siguiente reconoce formas geométricas, las más profundas identifican objetos completos como un rostro o un auto.<sup id="fnref4:18"><a class="footnote-ref" href="#fn:18">18</a></sup></li>
+<li><strong>Capa de salida:</strong> Produce el resultado final (una predicción, una clasificación, un texto generado)</li>
+</ol>
+<p>Cada conexión entre neuronas tiene un peso, un número que indica qué tan importante es esa conexión. Durante el entrenamiento, estos pesos se ajustan millones de veces hasta que la red aprende a dar respuestas correctas.<sup id="fnref3:18"><a class="footnote-ref" href="#fn:18">18</a></sup></p>
+<details class="info">
+<summary>Profundiza: el ciclo de entrenamiento paso a paso</summary>
+<p>A diferencia de la programación tradicional, donde una persona escribe reglas fijas, en el aprendizaje profundo la máquina descubre sus propias reglas. Lo hace repitiendo un ciclo de tres pasos:</p>
+<ol>
+<li><strong>Propagación hacia adelante (<em>Forward Propagation</em>):</strong> Los datos entran por la capa de entrada y viajan hacia adelante, capa por capa, hasta producir una respuesta en la salida.<sup id="fnref:17"><a class="footnote-ref" href="#fn:17">17</a></sup></li>
+<li><strong>Cálculo del error:</strong> El sistema compara su respuesta con la correcta y calcula qué tan equivocado está usando una "función de pérdida", básicamente, una medida numérica de su error.<sup id="fnref:19"><a class="footnote-ref" href="#fn:19">19</a></sup></li>
+<li><strong>Retropropagación (<em>Backpropagation</em>):</strong> El error se envía de regreso por la red para ajustar los pesos de las conexiones. Las conexiones que contribuyeron al error se debilitan; las que habrían dado la respuesta correcta se refuerzan.<sup id="fnref:20"><a class="footnote-ref" href="#fn:20">20</a></sup></li>
+</ol>
+<p>Este ciclo se repite millones de veces. Con cada repetición la red minimiza sus errores, hasta que es capaz de hacer predicciones precisas con datos que nunca ha visto.</p>
+</details>
+<h2 id="que-es-la-inteligencia-artificial-generativa-generative-ai">¿Qué es la Inteligencia Artificial Generativa? (Generative AI)<a class="headerlink" href="#que-es-la-inteligencia-artificial-generativa-generative-ai" title="Permanent link">&para;</a></h2>
+<p>Durante la mayor parte de la década pasada, el enfoque del aprendizaje profundo estuvo en la clasificación y predicción. Estos modelos aprenden la frontera de decisión entre categorías (ej. "esto es un perro" vs. "esto es un gato") basándose en características de los datos de entrenamiento. Se les llama modelos <em>discriminativos</em> porque su tarea es distinguir, es decir, responden a la pregunta "¿qué es esto?". Son los que están detrás de aplicaciones como filtros de spam, detección de fraudes bancarios, diagnóstico médico por imagen y análisis de sentimientos en redes sociales <sup id="fnref:21"><a class="footnote-ref" href="#fn:21">21</a></sup>.</p>
+<p>Los modelos <em>generativos</em> hacen algo fundamentalmente distinto, en lugar de aprender solo las fronteras entre categorías, aprenden la distribución completa de los datos, es decir, las reglas estadísticas de cómo se estructura la información <sup id="fnref2:21"><a class="footnote-ref" href="#fn:21">21</a></sup>. Esto les permite crear contenido nuevo que se asemeja a lo que vieron durante el entrenamiento: texto, imágenes, audio, video.</p>
+<details class="example">
+<summary>Comparación: modelos discriminativos vs generativos</summary>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Discriminativos</th>
+<th>Generativos</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Qué hacen</strong></td>
+<td>Clasifican o distinguen entre categorías</td>
+<td>Crean contenido nuevo</td>
+</tr>
+<tr>
+<td><strong>Pregunta</strong></td>
+<td>"¿Qué es esto?"</td>
+<td>"¿Cómo sería algo como esto?"</td>
+</tr>
+<tr>
+<td><strong>Cómo aprenden</strong></td>
+<td>Fronteras de decisión entre clases (aprendizaje supervisado)</td>
+<td>Distribuciones completas de datos (auto-supervisado o no supervisado) <sup id="fnref3:21"><a class="footnote-ref" href="#fn:21">21</a></sup></td>
+</tr>
+<tr>
+<td><strong>Ejemplos</strong></td>
+<td>Filtro de spam, reconocimiento facial, diagnóstico médico</td>
+<td>ChatGPT, DALL-E, Midjourney, Suno</td>
+</tr>
+<tr>
+<td><strong>Ventaja</strong></td>
+<td>Más rápidos de entrenar, más fáciles de interpretar <sup id="fnref4:21"><a class="footnote-ref" href="#fn:21">21</a></sup></td>
+<td>Pueden crear contenido original y manejar datos limitados <sup id="fnref5:21"><a class="footnote-ref" href="#fn:21">21</a></sup></td>
+</tr>
+<tr>
+<td><strong>Limitación</strong></td>
+<td>No pueden generar nada nuevo</td>
+<td>Costosos computacionalmente, pueden generar contenido sesgado <sup id="fnref6:21"><a class="footnote-ref" href="#fn:21">21</a></sup></td>
+</tr>
+</tbody>
+</table>
+</details>
+<p>En 2017, un equipo de Google publicó "Attention Is All You Need", el paper que introdujo la arquitectura Transformer.<sup id="fnref:22"><a class="footnote-ref" href="#fn:22">22</a></sup> Los modelos anteriores (llamados redes recurrentes) procesaban texto palabra por palabra, en secuencia. El Transformer cambió esto con un mecanismo de "atención" que permite al modelo enfocarse en las partes más relevantes de todo el texto de entrada simultáneamente, procesando secuencias completas en paralelo. Esto lo hizo mucho más rápido de entrenar y permitió que los modelos crecieran exponencialmente.<sup id="fnref2:22"><a class="footnote-ref" href="#fn:22">22</a></sup></p>
+<p>El resultado: en noviembre de 2022, OpenAI lanzó ChatGPT — un modelo basado en Transformers — al público y alcanzó 100 millones de usuarios en solo dos meses, un récord histórico de adopción tecnológica.<sup id="fnref:23"><a class="footnote-ref" href="#fn:23">23</a></sup></p>
+<h2 id="como-funcionan-los-modelos-de-lenguaje-de-gran-tamano">¿Cómo Funcionan los Modelos de Lenguaje de Gran Tamaño?<a class="headerlink" href="#como-funcionan-los-modelos-de-lenguaje-de-gran-tamano" title="Permanent link">&para;</a></h2>
+<p>Los modelos de de lenguaje de gran tamaño son modelos de inteligencia artificial generativa que son entrenados con enormes cantidades de texto de Internet, lo que les permite procesar y generar lenguaje natural<sup id="fnref:24"><a class="footnote-ref" href="#fn:24">24</a></sup>. Cuando escribes algo, el modelo calcula la distribución de probabilidad para el siguiente <strong>token</strong> (que puede ser una palabra o parte de ella) basándose en todo el contexto previo. <strong>No "entienden" lo que dicen</strong>, predicen palabras basándose en patrones estadísticos.</p>
+<h3 id="cotorros-estocasticos-stochastic-parrots">"Cotorros estocásticos" (Stochastic Parrots)<a class="headerlink" href="#cotorros-estocasticos-stochastic-parrots" title="Permanent link">&para;</a></h3>
+<p><img alt="Ilustración de un loro estocástico representando los modelos de lenguaje" src="../images/03_cotorros.png" /></p>
+<p>Este término fue acuñado por las investigadoras Emily Bender y Timnit Gebru (2021) <sup id="fnref:25"><a class="footnote-ref" href="#fn:25">25</a></sup>. La metáfora sugiere que estos modelos son como loros sofisticados que combinan patrones de lenguaje sin comprender su significado.</p>
+<div class="admonition warning">
+<p class="admonition-title">Implicaciones</p>
+<ul>
+<li>Pueden generar texto convincente pero completamente falso (<strong>alucinaciones</strong>)</li>
+<li>Pueden reproducir los sesgos de sus datos de entrenamiento</li>
+<li>Fueron entrenados principalmente con texto de Internet en inglés, de sitios web creados mayoritariamente por hombres, blancos, del Norte Global</li>
+</ul>
+</div>
+<details class="example">
+<summary>Sobre Timnit Gebru y el paper que sacudió a Google</summary>
+<p>Investigadora eritreo-etíope-estadounidense en ética de la IA. En diciembre de 2020, su empleo en Google terminó por el paper "On the Dangers of Stochastic Parrots". Aproximadamente 2,700 empleados firmaron una carta de protesta. Es cofundadora de Black in AI y fundadora del <a href="https://www.dair-institute.org/">Distributed Artificial Intelligence Research Institute (DAIR)</a>. Su caso es emblemático sobre el poder de las grandes empresas tecnológicas sobre la investigación crítica.<sup id="fnref:26"><a class="footnote-ref" href="#fn:26">26</a></sup></p>
+</details>
+<h3 id="alineacion-como-se-hacen-utiles-y-seguros-los-llms">Alineación: cómo se hacen útiles (y seguros) los LLMs<a class="headerlink" href="#alineacion-como-se-hacen-utiles-y-seguros-los-llms" title="Permanent link">&para;</a></h3>
+<p>Un modelo de lenguaje entrenado con texto de Internet puede predecir palabras, pero no necesariamente tiene los resultados deseados ni se alinea con valores humanos. Para cerrar esa brecha se utilizan técnicas de alineación:</p>
+<details class="info" open="open">
+<summary>¿Cómo se alinean los LLMs? SFT, RLHF y Constitutional AI</summary>
+<p><strong>Fine-tuning supervisado (SFT):</strong> Consiste en tomar un modelo de lenguaje preentrenado y seguir entrenándolo con un conjunto de datos más pequeño y específico para una tarea, con ejemplos etiquetados para que funcione mejor en la tarea específica sin perder los conocimientos generales adquiridos durante el preentrenamiento. <sup id="fnref:27"><a class="footnote-ref" href="#fn:27">27</a></sup>.</p>
+<p><strong>RLHF (Reinforcement Learning from Human Feedback):</strong> Evaluadores humanos comparan pares de respuestas del modelo y eligen cuál es mejor. Con esas comparaciones se entrena un "modelo de recompensa" que aprende a predecir qué respuestas prefieren los humanos. El modelo se optimiza para maximizar esas recompensas <sup id="fnref:28"><a class="footnote-ref" href="#fn:28">28</a></sup>.</p>
+<p><strong>Constitutional AI (Anthropic, 2022):</strong> En lugar de depender exclusivamente de evaluadores humanos, el modelo se entrena usando un conjunto de principios escritos (una "constitución"). El modelo genera respuestas, se autocritica según esos principios, y se revisa a sí mismo.<sup id="fnref:29"><a class="footnote-ref" href="#fn:29">29</a></sup></p>
+</details>
+<h2 id="ia-agentica-agentic-ai">IA Agéntica (Agentic AI)<a class="headerlink" href="#ia-agentica-agentic-ai" title="Permanent link">&para;</a></h2>
+<p>Sistemas de IA que actúan de manera autónoma para lograr objetivos específicos, realizando múltiples acciones en secuencia sin intervención humana constante <sup id="fnref:30"><a class="footnote-ref" href="#fn:30">30</a></sup>. La principal diferencia con ChatGPT y otros chatbots es que estas aplicaciones responden a prompts individuales, mientras que un agente de IA puede planear, ejecutar tareas complejas y adaptarse según los resultados.</p>
+<p><img alt="Diagrama de cómo funciona un agente de IA: planear, ejecutar, adaptarse" src="../images/04_AgenticAI.png" /></p>
+<p><strong>Ejemplo:</strong> En lugar de pedir "escríbeme un análisis de mercado" y recibir una respuesta, un agente podría buscar datos en internet, organizarlos, hacer el análisis, crear visualizaciones y escribir un reporte completo.</p>
+<div class="admonition danger">
+<p class="admonition-title">Advertencia</p>
+<p>Los agentes de IA requieren supervisión humana. No son todavía lo suficientemente confiables para tareas críticas sin supervisión. Deben usarse para aumentar la productividad, no para reemplazar el criterio humano. <strong>Nunca compartas contraseñas, información bancaria o datos sensibles con estos sistemas.</strong></p>
+</div>
+<h2 id="y-ahora-que-de-entender-la-ia-a-cuestionar-sus-impactos">¿Y ahora qué? De entender la IA a cuestionar sus impactos<a class="headerlink" href="#y-ahora-que-de-entender-la-ia-a-cuestionar-sus-impactos" title="Permanent link">&para;</a></h2>
+<p>La IA tiene más de 70 años de historia. A lo largo de ese camino hubo "inviernos", periodos donde se prometió demasiado y la tecnología no cumplió. Ese patrón se repite hoy, la IA generativa y agéntica genera enormes expectativas, pero también riesgos reales que es importante entender.</p>
+<p>Lo que habilitó la IA moderna fue una combinación de tres factores: más datos disponibles, más poder de cómputo (GPUs) y mejores algoritmos (especialmente los Transformers). Pero entender <em>cómo</em> funciona la IA es solo el primer paso. Las preguntas más importantes son: <strong>¿para quién funciona? ¿a quién deja fuera? ¿qué sesgos reproduce?</strong></p>
+<p>Los modelos de IA aprenden de datos que reflejan las desigualdades del mundo real. Si un modelo se entrena con datos que sobrerrepresentan a ciertos grupos y subrrepresentan a otros, sus predicciones reproducirán esas mismas desigualdades. En el siguiente módulo exploraremos los <strong>sesgos algorítmicos</strong>: cómo se originan, cómo afectan a comunidades en América Latina, y qué podemos hacer al respecto.</p>
+<div class="admonition info">
+<p class="admonition-title">Lo que viene</p>
+<p><strong>Módulo 2: Sesgos algorítmicos</strong>. ¿Qué pasa cuando la IA discrimina? Casos reales, desde reconocimiento facial hasta sistemas de justicia, y herramientas para identificar y cuestionar estos sesgos.</p>
+</div>
+<details class="abstract">
+<summary>Glosario de conceptos clave</summary>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Definición breve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inteligencia Artificial (IA)</td>
+<td>Sistemas informáticos que realizan tareas cognitivas: interpretar habla, identificar patrones, hacer predicciones</td>
+</tr>
+<tr>
+<td>Machine Learning (ML)</td>
+<td>Algoritmos que aprenden de datos sin ser programados explícitamente</td>
+</tr>
+<tr>
+<td>Deep Learning</td>
+<td>Redes neuronales con múltiples capas. Son "profundos" porque contienen muchas capas, no porque son "más inteligentes"</td>
+</tr>
+<tr>
+<td>Red neuronal</td>
+<td>Modelo computacional inspirado en las neuronas del cerebro, organizado en capas de entrada, ocultas y de salida</td>
+</tr>
+<tr>
+<td>Datos de entrenamiento</td>
+<td>El conjunto de ejemplos que un modelo usa para aprender patrones. Su calidad y representatividad determinan el comportamiento del modelo</td>
+</tr>
+<tr>
+<td>Fine-tuning</td>
+<td>Tomar un modelo preentrenado y adaptarlo con datos especializados para una tarea específica, sin entrenarlo desde cero</td>
+</tr>
+<tr>
+<td>LLM (Large Language Model)</td>
+<td>Modelos de lenguaje generativos que predicen la siguiente palabra más probable</td>
+</tr>
+<tr>
+<td>Transformer</td>
+<td>Arquitectura de red neuronal con mecanismo de "atención" que procesa secuencias completas en paralelo (Google, 2017)</td>
+</tr>
+<tr>
+<td>Inferencia</td>
+<td>Cuando un modelo ya entrenado aplica lo aprendido a datos nuevos</td>
+</tr>
+<tr>
+<td>Tokenización</td>
+<td>Los LLMs nunca "ven" texto directamente. El texto se divide en "tokens", fragmentos de texto que se convierten en números. Un token equivale a aproximadamente 4 caracteres en inglés.</td>
+</tr>
+<tr>
+<td>IA generativa</td>
+<td>IA que crea contenido nuevo (texto, imagen, audio, video)</td>
+</tr>
+<tr>
+<td>IA discriminativa</td>
+<td>IA que clasifica o distingue entre categorías</td>
+</tr>
+<tr>
+<td>Alineación (RLHF)</td>
+<td>Técnicas para que los modelos respondan de forma útil y segura, usando retroalimentación humana o principios escritos</td>
+</tr>
+<tr>
+<td>Alucinaciones</td>
+<td>Cuando un modelo genera texto convincente pero factualmente incorrecto, porque predice palabras probables, no verifica hechos</td>
+</tr>
+<tr>
+<td>IA agéntica (Agentic AI)</td>
+<td>Sistemas de IA que actúan de forma autónoma para lograr objetivos, ejecutando múltiples acciones en secuencia</td>
+</tr>
+<tr>
+<td>Temperatura</td>
+<td>Controla la aleatoriedad de las respuestas. Baja = respuestas predecibles. Alta = respuestas diversas pero potencialmente incoherentes.</td>
+</tr>
+<tr>
+<td>Ventana de contexto</td>
+<td>La cantidad máxima de texto que un LLM puede procesar en una interacción. Si la conversación excede la ventana, el modelo "olvida".</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="tip">
+<summary>Recursos para seguir aprendiendo</summary>
+<ul>
+<li><strong>Teachable Machine (Google):</strong> https://teachablemachine.withgoogle.com/ — Entrena tu primer modelo de IA sin código</li>
+<li><strong>Google Quick, Draw!:</strong> https://quickdraw.withgoogle.com/ — Dibuja y ve cómo una IA adivina qué es</li>
+<li><strong>Embedding Visualization:</strong> https://helboukkouri.github.io/embedding-visualization/ — Ve cómo la IA representa palabras como números</li>
+<li><strong>Elements of AI (en español):</strong> https://www.elementsofai.com/es/</li>
+<li><strong>Google AI - Intro al ML (español):</strong> https://cloud.google.com/learn/training/machinelearning-ai?hl=es</li>
+<li><strong>Fast.ai:</strong> https://www.fast.ai/</li>
+<li><strong>Anthropic Courses:</strong> https://anthropic.skilljar.com/</li>
+<li>https://www.skills.google/</li>
+<li>https://notebooklm.google.com/</li>
+</ul>
+</details>
+<hr />
+<h2 id="referencias">Referencias<a class="headerlink" href="#referencias" title="Permanent link">&para;</a></h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p>Google Cloud. Artificial intelligence (AI): a simple-to-understand guide. <a href="https://cloud.google.com/learn/what-is-artificial-intelligence?hl=en">https://hai.stanford.edu/assets/files/hai_ai-index-report-2024-smaller2.pdf</a>&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Boston Institute of Analytics. How Machine Learning Powers Recommendation Systems (Netflix, Amazon, Spotify). <a href="https://bostoninstituteofanalytics.org/blog/how-machine-learning-powers-recommendation-systems-netflix-amazon-spotify/#:~:text=Machine%20Learning%20provides%20recommendation%20systems,provides%20the%20most%20tailored%20recommendations">https://bostoninstituteofanalytics.org/blog/how-machine-learning-powers-recommendation-systems-netflix-amazon-spotify/#:~:text=Machine%20Learning%20provides%20recommendation%20systems,provides%20the%20most%20tailored%20recommendations</a>.&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Google. Google Maps 101: How AI helps predict traffic and determine routes. <a href="https://blog.google/products-and-platforms/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/#:~:text=To%20predict%20what%20traffic%20will,Sydney%2C%20Tokyo%2C%20and%20Washington%20D.C.">https://blog.google/products-and-platforms/products/maps/google-maps-101-how-ai-helps-predict-traffic-and-determine-routes/#:~:text=To%20predict%20what%20traffic%20will,Sydney%2C%20Tokyo%2C%20and%20Washington%20D.C.</a>&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p>ScienceABC. How Do Snapchat And Instagram Filters Work?. <a href="https://www.scienceabc.com/innovation/how-do-snapchat-and-instagram-filters-work.html#:~:text=The%20computer%20converts%20the%20image,your%20face%20to%20one%20side.">https://www.scienceabc.com/innovation/how-do-snapchat-and-instagram-filters-work.html#:~:text=The%20computer%20converts%20the%20image,your%20face%20to%20one%20side.</a>&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:5">
+<p>IBM. ¿Qué es el aprendizaje automático?. <a href="https://www.ibm.com/mx-es/think/topics/machine-learning">https://www.ibm.com/mx-es/think/topics/machine-learning</a>&#160;<a class="footnote-backref" href="#fnref:5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:6">
+<p>DataRobot. The importance of machine learning data. <a href="https://www.datarobot.com/blog/the-importance-of-machine-learning-data/#:~:text=What%20type%20of%20data%20does,series%20data%2C%20and%20text%20data.">https://www.datarobot.com/blog/the-importance-of-machine-learning-data/#:~:text=What%20type%20of%20data%20does,series%20data%2C%20and%20text%20data.</a>&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p>DataCamp. <em>What Is an Algorithm?</em>. <a href="https://www.datacamp.com/blog/what-is-an-algorithm">https://www.datacamp.com/blog/what-is-an-algorithm</a>&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p>GeeksforGeeks. Traditional Programming vs Machine Learning. <a href="https://www.geeksforgeeks.org/machine-learning/traditional-programming-vs-machine-learning/">https://www.geeksforgeeks.org/machine-learning/traditional-programming-vs-machine-learning/</a>&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:9">
+<p>Google for Developers. <em>Supervised Learning</em>. <a href="https://developers.google.com/machine-learning/intro-to-ml/supervised">https://developers.google.com/machine-learning/intro-to-ml/supervised</a>&#160;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:10">
+<p>GeeksforGeeks. <em>What is Unsupervised Learning</em>. <a href="https://developers.google.com/machine-learning/intro-to-ml/supervised">https://developers.google.com/machine-learning/intro-to-ml/supervised</a>&#160;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:11">
+<p>IBM. Qué es el aprendizaje por refuerzo. <a href="https://www.ibm.com/mx-es/think/topics/reinforcement-learning">https://www.ibm.com/mx-es/think/topics/reinforcement-learning</a>&#160;<a class="footnote-backref" href="#fnref:11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:12">
+<p>IBM. ¿Qué es el entrenamiento de modelos?. <a href="https://www.ibm.com/mx-es/think/topics/model-training">https://www.ibm.com/mx-es/think/topics/model-training</a>&#160;<a class="footnote-backref" href="#fnref:12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:13">
+<p>GeeksforGeeks. <em>What is Model Validation and Why is it Important?</em>. <a href="https://www.geeksforgeeks.org/machine-learning/what-is-model-validation-and-why-is-it-important/">https://www.geeksforgeeks.org/machine-learning/what-is-model-validation-and-why-is-it-important/</a>&#160;<a class="footnote-backref" href="#fnref:13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:14">
+<p>IBM. ¿Qué es el refinamiento?. <a href="https://www.ibm.com/mx-es/think/topics/fine-tuning">https://www.ibm.com/mx-es/think/topics/fine-tuning</a>&#160;<a class="footnote-backref" href="#fnref:14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:15">
+<p>Google Cloud. ¿Qué es la inferencia de IA?. <a href="https://cloud.google.com/discover/what-is-ai-inference?hl=es-419">https://cloud.google.com/discover/what-is-ai-inference?hl=es-419</a>&#160;<a class="footnote-backref" href="#fnref:15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:16">
+<p>IBM. El modelo de redes neuronales. <a href="https://www.ibm.com/docs/es/spss-modeler/saas?topic=networks-neural-model">https://www.ibm.com/docs/es/spss-modeler/saas?topic=networks-neural-model</a>&#160;<a class="footnote-backref" href="#fnref:16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:17">
+<p>DataCamp. Propagación hacia delante en redes neuronales: Guía completa. <a href="https://www.datacamp.com/es/tutorial/forward-propagation-neural-networks">https://www.datacamp.com/es/tutorial/forward-propagation-neural-networks</a>&#160;<a class="footnote-backref" href="#fnref:17" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:18">
+<p>IBM. ¿Qué es el aprendizaje profundo?. <a href="https://www.ibm.com/mx-es/think/topics/deep-learning">https://www.ibm.com/mx-es/think/topics/deep-learning</a>&#160;<a class="footnote-backref" href="#fnref:18" title="Jump back to footnote 18 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:18" title="Jump back to footnote 18 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:18" title="Jump back to footnote 18 in the text">&#8617;</a><a class="footnote-backref" href="#fnref4:18" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:19">
+<p>DataCamp. Explicación de las funciones de pérdida en el machine learning. <a href="https://www.datacamp.com/es/tutorial/loss-function-in-machine-learning">https://www.datacamp.com/es/tutorial/loss-function-in-machine-learning</a>&#160;<a class="footnote-backref" href="#fnref:19" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:20">
+<p>IBM. ¿Qué es la retropropagación?. <a href="https://www.ibm.com/mx-es/think/topics/backpropagation">https://www.ibm.com/mx-es/think/topics/backpropagation</a>&#160;<a class="footnote-backref" href="#fnref:20" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:21">
+<p>GeeksforGeeks. Generative AI vs Discriminative AI. Artículo divulgativo. <a href="https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-vs-discriminative-ai/">https://www.geeksforgeeks.org/artificial-intelligence/generative-ai-vs-discriminative-ai/</a>&#160;<a class="footnote-backref" href="#fnref:21" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:21" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:21" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref4:21" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref5:21" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref6:21" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:22">
+<p>Vaswani et al. (2017). "<em>Attention Is All You Need</em>". <a href="https://arxiv.org/abs/1706.03762">https://arxiv.org/abs/1706.03762</a>&#160;<a class="footnote-backref" href="#fnref:22" title="Jump back to footnote 22 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:22" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:23">
+<p>Capgemini. "<em>A Chorus of Disruption: From Cave Paintings to Large Language Models</em>". <a href="https://www.capgemini.com/mx-es/insights/expert-perspectives/auditing-chatgpt-part-i/#:~:text=The%20technological%20history%20of%20the,launched%20the%20era%20of%20LLMs.">https://www.capgemini.com/mx-es/insights/expert-perspectives/auditing-chatgpt-part-i/#:~:text=The%20technological%20history%20of%20the,launched%20the%20era%20of%20LLMs.</a>&#160;<a class="footnote-backref" href="#fnref:23" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:24">
+<p>IBM. ¿Qué son los grandes modelos de lenguaje (LLM)?. <a href="https://www.ibm.com/mx-es/think/topics/large-language-models">https://www.ibm.com/mx-es/think/topics/large-language-models</a>&#160;<a class="footnote-backref" href="#fnref:24" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:25">
+<p>Bender &amp; Gebru (2021). "<em>On the Dangers of Stochastic Parrots.</em>" <a href="https://dl.acm.org/doi/10.1145/3442188.3445922">https://dl.acm.org/doi/10.1145/3442188.3445922</a>&#160;<a class="footnote-backref" href="#fnref:25" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:26">
+<p>MIT Technology Review. "<em>We read the paper that forced Timnit Gebru out of Google. Here’s what it says.</em>" <a href="https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/">https://www.technologyreview.com/2020/12/04/1013294/google-ai-ethics-research-paper-forced-out-timnit-gebru/</a>&#160;<a class="footnote-backref" href="#fnref:26" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:27">
+<p>GeeksforGeeks. "<em>Supervised Fine-Tuning (SFT) for LLMs.</em>" <a href="https://www.geeksforgeeks.org/artificial-intelligence/supervised-fine-tuning-sft-for-llms/">https://www.geeksforgeeks.org/artificial-intelligence/supervised-fine-tuning-sft-for-llms/</a>&#160;<a class="footnote-backref" href="#fnref:27" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:28">
+<p>Sandgarden. "#<em>Teaching AI to Play Nice: The Art and Science of LLM Alignment.</em>" <a href="https://www.sandgarden.com/learn/llm-alignment">https://www.sandgarden.com/learn/llm-alignment</a>&#160;<a class="footnote-backref" href="#fnref:28" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:29">
+<p>Bai et al. (2022). "<em>Constitutional AI: Harmlessness from AI Feedback</em>". <a href="https://arxiv.org/abs/2212.08073">https://arxiv.org/abs/2212.08073</a>&#160;<a class="footnote-backref" href="#fnref:29" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:30">
+<p>Google Cloud. "<em>What is an AI agent</em>?. <a href="https://cloud.google.com/discover/what-are-ai-agents?hl=en">https://cloud.google.com/discover/what-are-ai-agents?hl=en</a>&#160;<a class="footnote-backref" href="#fnref:30" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Anterior: Inicio">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                Inicio
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; 2026 Hijas de Internet &bull; Descifrando la IA
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://instagram.com/hijasdeinternet" target="_blank" rel="noopener" title="Hijas de Internet en Instagram" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224.3 141a115 115 0 1 0-.6 230 115 115 0 1 0 .6-230m-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1-.6-149.2m93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1-53.6 0m129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8M399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://open.spotify.com/show/hijasdeinternet" target="_blank" rel="noopener" title="Podcast en Spotify" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256 8a248 248 0 1 0 0 496 248 248 0 1 0 0-496m100.7 364.9c-4.2 0-6.8-1.3-10.7-3.6-62.4-37.6-135-39.2-206.7-24.5-3.9 1-9 2.6-11.9 2.6-9.7 0-15.8-7.7-15.8-15.8 0-10.3 6.1-15.2 13.6-16.8 81.9-18.1 165.6-16.5 237 26.2 6.1 3.9 9.7 7.4 9.7 16.5s-7.1 15.4-15.2 15.4m26.9-65.6c-5.2 0-8.7-2.3-12.3-4.2-62.5-37-155.7-51.9-238.6-29.4-4.8 1.3-7.4 2.6-11.9 2.6-10.7 0-19.4-8.7-19.4-19.4s5.2-17.8 15.5-20.7c27.8-7.8 56.2-13.6 97.8-13.6 64.9 0 127.6 16.1 177 45.5 8.1 4.8 11.3 11 11.3 19.7-.1 10.8-8.5 19.5-19.4 19.5m31-76.2c-5.2 0-8.4-1.3-12.9-3.9-71.2-42.5-198.5-52.7-280.9-29.7-3.6 1-8.1 2.6-12.9 2.6-13.2 0-23.3-10.3-23.3-23.6 0-13.6 8.4-21.3 17.4-23.9 35.2-10.3 74.6-15.2 117.5-15.2 73 0 149.5 15.2 205.4 47.8 7.8 4.5 12.9 10.7 12.9 22.6 0 13.6-11 23.3-23.2 23.3"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.tabs.link", "toc.integrate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
