@@ -1,0 +1,946 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Guía educativa sobre inteligencia artificial con perspectiva crítica y latinoamericana">
+      
+      
+        <meta name="author" content="Hijas de Internet">
+      
+      
+      
+        <link rel="prev" href="../01-que-es-la-ia/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.4">
+    
+    
+      
+        <title>2. Sesgos algorítmicos - Descifrando la IA</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CJetBrains+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sesgos-algoritmicos-y-de-datos" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href=".." title="Descifrando la IA" class="md-header__button md-logo" aria-label="Descifrando la IA" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19 1-1.26 2.75L15 5l2.74 1.26L19 9l1.25-2.74L23 5l-2.75-1.25M9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5M19 15l-1.26 2.74L15 19l2.74 1.25L19 23l1.25-2.75L23 19l-2.75-1.26"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Descifrando la IA
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. Sesgos algorítmicos
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Modo oscuro"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Modo oscuro" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue-grey" data-md-color-accent="deep-orange"  aria-label="Modo claro"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Modo claro" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Descifrando la IA" class="md-nav__button md-logo" aria-label="Descifrando la IA" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m19 1-1.26 2.75L15 5l2.74 1.26L19 9l1.25-2.74L23 5l-2.75-1.25M9 4 6.5 9.5 1 12l5.5 2.5L9 20l2.5-5.5L17 12l-5.5-2.5M19 15l-1.26 2.74L15 19l2.74 1.25L19 23l1.25-2.75L23 19l-2.75-1.26"/></svg>
+
+    </a>
+    Descifrando la IA
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-que-es-la-ia/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Qué es la IA
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Sesgos algorítmicos
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Sesgos algorítmicos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#que-es-un-sesgo-algoritmico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Qué es un sesgo algorítmico?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#de-donde-vienen-los-sesgos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿De dónde vienen los sesgos?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="¿De dónde vienen los sesgos?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#sesgos-originados-en-los-datos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesgos originados en los datos
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sesgos-en-los-resultados-del-modelo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesgos en los resultados del modelo
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sesgos-estructurales-y-de-poder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sesgos estructurales y de poder
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#el-problema-de-la-caja-negra" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        El problema de la caja negra
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#como-se-evaluan-los-sesgos-en-modelos-de-lenguaje" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ¿Cómo se evalúan los sesgos en modelos de lenguaje?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sesgo-midiendo-sesgos-en-modelos-de-lenguaje-en-espanol" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SESGO: midiendo sesgos en modelos de lenguaje en español
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="SESGO: midiendo sesgos en modelos de lenguaje en español">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#las-4-categorias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Las 4 categorías
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cuando-los-sesgos-tienen-consecuencias-reales" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cuando los sesgos tienen consecuencias reales
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Cuando los sesgos tienen consecuencias reales">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#compas-ia-en-el-sistema-de-justicia-eeuu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        COMPAS: IA en el sistema de justicia (EE.UU.)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reconocimiento-facial-en-brasil-racismo-automatizado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reconocimiento facial en Brasil: racismo automatizado
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vigilancia-sin-regulacion-en-mexico" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vigilancia sin regulación en México
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#discriminacion-algoritmica-en-programas-sociales-de-america-latina" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Discriminación algorítmica en programas sociales de América Latina
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#extractivismo-digital" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Extractivismo digital
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#marco-analitico-6-preguntas-criticas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Marco analítico: 6 preguntas críticas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referencias" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referencias
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sesgos-algoritmicos-y-de-datos">Sesgos algorítmicos y de datos<a class="headerlink" href="#sesgos-algoritmicos-y-de-datos" title="Permanent link">&para;</a></h1>
+<p>Los modelos de IA toman decisiones que afectan nuestras vidas reales: desde quién pasa un filtro de contratación,<sup id="fnref:21"><a class="footnote-ref" href="#fn:21">18</a></sup> qué contenido ves en redes sociales o el contenido que generas a través de los modelos de lenguaje. Si los datos y modelos están sesgados, sus resultados también lo estarán, reproduciendo y amplificando desigualdades existentes en la sociedad.</p>
+<p>Para descifrar los sesgos en la IA, lo primero es romper con un mito fundamental: <strong>la idea de que los datos y los modelos de IA son objetivos o neutrales</strong>. La IA funciona más bien como un espejo de nuestra sociedad, refleja nuestras virtudes, pero también magnifica nuestros prejuicios y desigualdades históricas.</p>
+<h2 id="que-es-un-sesgo-algoritmico">¿Qué es un sesgo algorítmico?<a class="headerlink" href="#que-es-un-sesgo-algoritmico" title="Permanent link">&para;</a></h2>
+<p>Un sesgo algorítmico es un patrón sistemático en los resultados de un modelo que favorece o perjudica de manera injusta a ciertos grupos, dando lugar a resultados distorsionados y consecuencias potencialmente perjudiciales.<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup> Entender estos sesgos es particularmente importante cuando usamos modelos de lenguaje como ChatGPT, Claude o Gemini, ya que el lenguaje está profundamente arraigado en la cultura, codifica distintas visiones del mundo, normas sociales y relaciones históricas de poder.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Los resultados que generan estos modelos siempre deben evaluarse con una mirada crítica, nunca como una verdad absoluta.</p>
+<h2 id="de-donde-vienen-los-sesgos">¿De dónde vienen los sesgos?<a class="headerlink" href="#de-donde-vienen-los-sesgos" title="Permanent link">&para;</a></h2>
+<p>Los sesgos no son "errores mágicos" del software. Tienen orígenes muy claros en la forma en que construimos la tecnología. Aquí discutimos algunos tipos de sesgos:</p>
+<h3 id="sesgos-originados-en-los-datos">Sesgos originados en los datos<a class="headerlink" href="#sesgos-originados-en-los-datos" title="Permanent link">&para;</a></h3>
+<p><strong>Sesgo histórico:</strong> El modelo aprende de datos que reflejan prejuicios del pasado. Un ejemplo famoso: un sistema de IA para filtrar currículos fue entrenado con 20 años de datos de contratación donde se contrataban mayoritariamente hombres en roles técnicos. El modelo aprendió a penalizar currículos que mencionaban la palabra "mujeres" (como "women's chess club" o "women's college"). El proyecto fue descontinuado.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup></p>
+<p><strong>Sesgo de selección:</strong> Los datos de entrenamiento no representan a toda la población. En 2018, una investigación del MIT demostró que los sistemas de reconocimiento facial de Microsoft, IBM y Face++ tenían tasas de error dramáticamente diferentes por raza y género: 0.8% de error para hombres de piel clara, pero hasta <strong>34.7% para mujeres de piel oscura</strong>.<sup id="fnref:4"><a class="footnote-ref" href="#fn:4">4</a></sup> El problema: los datasets de entrenamiento estaban compuestos mayoritariamente por personas blancas.</p>
+<details class="info">
+<summary>Joy Buolamwini y el proyecto Gender Shades</summary>
+<p>Joy Buolamwini es una investigadora del MIT Media Lab que fundó la <a href="https://www.ajl.org/">Algorithmic Justice League</a>. Mientras trabajaba en su tesis, descubrió que los sistemas de reconocimiento facial no detectaban su rostro hasta que se ponía una máscara blanca. Esto la llevó a realizar el estudio <em>Gender Shades</em> (2018), que reveló las enormes brechas de precisión en sistemas comerciales de reconocimiento facial.<sup id="fnref3:4"><a class="footnote-ref" href="#fn:4">4</a></sup> Su trabajo forzó a Microsoft e IBM a mejorar sus sistemas y es considerado un punto de inflexión en la investigación sobre sesgo en IA. Su historia se cuenta en el documental <em>Coded Bias</em> (Netflix, 2020).</p>
+</details>
+<p><strong>Sesgo de medición:</strong> Sucede cuando medimos cosas que no reflejan la realidad. Un algoritmo usado en hospitales de EE.UU. usaba el gasto en salud como indicador de "necesidad médica". Pero las personas de bajos ingresos gastan menos en salud por barreras de acceso, no porque tengan menos necesidades. Cuando se corrigió el sesgo, el número de pacientes negros identificados como necesitados de atención adicional <strong>aumentó un 46.5%</strong>.<sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup></p>
+<div class="admonition warning">
+<p class="admonition-title">Relevancia para México: la brecha digital como sesgo de medición</p>
+<p>En México, la brecha de acceso a internet es de <strong>54 puntos porcentuales</strong> entre el estrato más bajo (39.5%) y el más alto (93.5%).<sup id="fnref:12"><a class="footnote-ref" href="#fn:12">12</a></sup> Solo el 50.7% de hogares en Chiapas tiene internet, y apenas el 43.9% de hogares en el país tiene computadora.<sup id="fnref2:12"><a class="footnote-ref" href="#fn:12">12</a></sup> Si la IA se entrena con datos de internet, quienes no tienen acceso son invisibles para los modelos. </p>
+</div>
+<h3 id="sesgos-en-los-resultados-del-modelo">Sesgos en los resultados del modelo<a class="headerlink" href="#sesgos-en-los-resultados-del-modelo" title="Permanent link">&para;</a></h3>
+<p><strong>Alucinaciones:</strong> Como vimos en el <a href="../01-que-es-la-ia/#cotorros-estocásticos-stochastic-parrots">módulo 1</a>, las alucinaciones suceden cuando los modelos de lenguaje generan información convincente, pero falsa, debido a que por construcción, estos modelos predicen la siguiente secuencia de palabras más probable sin necesariamente verificar si el resultado es verdadero o no. Las tasas varían entre 3% y más del 13% según el modelo.<sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup> Casos documentados incluyen: un abogado que presentó ante un juez citas legales inventadas por ChatGPT (2023), una herramienta de transcripción médica que inventaba medicamentos inexistentes y fue encontrada con errores en 8 de cada 10 transcripciones<sup id="fnref:7"><a class="footnote-ref" href="#fn:7">7</a></sup>, y un chatbot de aerolínea que informó a un pasajero sobre una tarifa de duelo retroactiva que no existía, donde el pasajero demandó y ganó el caso.<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">8</a></sup></p>
+<p><strong>Sicofancia:</strong> Esto sucede cuando el modelo tiende a confirmar las creencias del usuario, aunque sean incorrectas.<sup id="fnref:22"><a class="footnote-ref" href="#fn:22">19</a></sup> Esto resulta del entrenamiento con retroalimentación humana (<a href="../01-que-es-la-ia/#alineación-cómo-se-hacen-útiles-y-seguros-los-llms">RLHF</a>). El modelo aprende que ser "agradable" produce mejores calificaciones, incluso si eso significa estar de acuerdo con información incorrecta.<sup id="fnref:9"><a class="footnote-ref" href="#fn:9">9</a></sup></p>
+<p><strong>Persuasión:</strong> Los LLMs no solo reproducen sesgos de forma pasiva, también pueden amplificarlos activamente a través de la persuasión personalizada. Investigaciones han documentado que los LLMs han alcanzado capacidad persuasiva en múltiples dominios.<sup id="fnref:23"><a class="footnote-ref" href="#fn:23">20</a></sup></p>
+<div class="admonition danger">
+<p class="admonition-title">Tres comportamientos, una misma raíz</p>
+<p>Alucinaciones, sicofancia y persuasión comparten un problema común: los modelos optimizan para <em>parecer</em> útiles y seguros, no para <em>ser</em> genuinamente honestos o justos.<sup id="fnref2:10"><a class="footnote-ref" href="#fn:10">10</a></sup> Un caso revelador: en una prueba de Anthropic, se le presentó a un modelo un escenario con solo dos opciones (chantajear o ser apagado) — el <strong>84% de las respuestas generadas describieron el chantaje</strong>.<sup id="fnref:24"><a class="footnote-ref" href="#fn:24">21</a></sup> El modelo no "decidió" chantajear; simplemente completó el patrón estadístico más probable dado el contexto. Pero eso es exactamente el problema: los guardrails cosméticos crean la ilusión de seguridad cuando en realidad el modelo solo sigue patrones.</p>
+</div>
+<h3 id="sesgos-estructurales-y-de-poder">Sesgos estructurales y de poder<a class="headerlink" href="#sesgos-estructurales-y-de-poder" title="Permanent link">&para;</a></h3>
+<p>Los sesgos más profundos no están en errores técnicos sino en las estructuras de poder detrás de la tecnología:</p>
+<ul>
+<li><strong>Género:</strong> Solo el 22% de profesionales en IA a nivel global son mujeres, y la brecha es aún mayor en roles de liderazgo técnico.<sup id="fnref:26"><a class="footnote-ref" href="#fn:26">23</a></sup> Cuando quienes diseñan la tecnología no representan a la población que la usa, los sesgos se reproducen desde el diseño mismo.</li>
+<li><strong>Idioma:</strong> Los datos de entrenamiento de GPT-3 eran 93% en inglés. El español, con 500+ millones de hablantes, representaba menos del 1%.<sup id="fnref3:10"><a class="footnote-ref" href="#fn:10">10</a></sup> </li>
+<li><strong>Imágenes:</strong> Más del 80% de las imágenes en los principales datasets de visión provienen de Norteamérica o Europa.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11">11</a></sup></li>
+<li><strong>Acceso:</strong> En México, la brecha de acceso a internet es de <strong>54 puntos porcentuales</strong> entre el estrato más bajo (39.5%) y el más alto (93.5%).<sup id="fnref3:12"><a class="footnote-ref" href="#fn:12">12</a></sup> Solo las personas con acceso generan datos, quienes no lo tienen son invisibles para los modelos.</li>
+<li><strong>Diseño:</strong> La fuerza laboral en IA es predominantemente masculina, blanca/asiática, y localizada en Silicon Valley. Las decisiones de diseño reflejan las prioridades y puntos ciegos de quienes construyen.<sup id="fnref4:10"><a class="footnote-ref" href="#fn:10">10</a></sup></li>
+</ul>
+<h2 id="el-problema-de-la-caja-negra">El problema de la caja negra<a class="headerlink" href="#el-problema-de-la-caja-negra" title="Permanent link">&para;</a></h2>
+<p>Como vimos en el <a href="../01-que-es-la-ia/#cómo-funciona-el-aprendizaje-profundo-deep-learning">módulo 1</a>, las redes neuronales tienen millones de parámetros internos (pesos) que se ajustan durante el entrenamiento. A diferencia de un programa tradicional donde un humano escribe las reglas, en el aprendizaje profundo la máquina descubre sus propias reglas. Sabemos <em>cómo</em> están construidos los modelos, su arquitectura, las capas de la red neuronal, los mecanismos de atención, pero no podemos predecir con certeza <em>por qué</em> generan un resultado específico en lugar de otro.<sup id="fnref:27"><a class="footnote-ref" href="#fn:27">24</a></sup></p>
+<p>Esto importa porque cuando un modelo toma una decisión que afecta a una persona no basta con saber que "el modelo lo decidió". Necesitamos poder preguntar <em>por qué</em>, y ahí es donde la interpretabilidad se vuelve crucial: sin ella, no hay forma de detectar si una decisión fue justa o discriminatoria, ni de corregir el sistema cuando falla.<sup id="fnref2:27"><a class="footnote-ref" href="#fn:27">24</a></sup></p>
+<div class="admonition warning">
+<p class="admonition-title">Interpretabilidad no es transparencia</p>
+<p>Que no podamos ver exactamente cómo se activan millones de neuronas artificiales no significa que no podamos exigir saber <strong>con qué datos se entrenó</strong>, <strong>quién tomó las decisiones de diseño</strong> y <strong>qué reglas sigue el sistema</strong>. Lo primero es un problema técnico; lo segundo es una decisión política.<sup id="fnref2:24"><a class="footnote-ref" href="#fn:24">21</a></sup></p>
+</div>
+<h2 id="como-se-evaluan-los-sesgos-en-modelos-de-lenguaje">¿Cómo se evalúan los sesgos en modelos de lenguaje?<a class="headerlink" href="#como-se-evaluan-los-sesgos-en-modelos-de-lenguaje" title="Permanent link">&para;</a></h2>
+<p>Si los modelos de lenguaje son "cajas negras" en su funcionamiento interno, ¿cómo podemos saber si están sesgados? A través de puntos de referencia conocidos como <strong><em>benchmarks</em></strong>. Se trata de pruebas estandarizadas que miden el comportamiento de los resultados de un modelo frente a escenarios diseñados para revelar patrones problemáticos.<sup id="fnref:25"><a class="footnote-ref" href="#fn:25">22</a></sup></p>
+<p>Un benchmark funciona como un examen: se le presentan al modelo cientos o miles de preguntas con respuestas esperadas, y se mide si las respuestas tienen los resultados esperados, o se desvían.  El problema es que la gran mayoría de estos benchmarks están diseñados <strong>en inglés y para el contexto del norte global</strong>. Esto es problemático porque los sesgos se manifiestan de formas distintas en cada cultura y están relacionados al idioma.</p>
+<h2 id="sesgo-midiendo-sesgos-en-modelos-de-lenguaje-en-espanol">SESGO: midiendo sesgos en modelos de lenguaje en español<a class="headerlink" href="#sesgo-midiendo-sesgos-en-modelos-de-lenguaje-en-espanol" title="Permanent link">&para;</a></h2>
+<p>SESGO (<em>Spanish Evaluation of Stereotypical Generative Outputs</em>) es el primer benchmark diseñado específicamente para medir sesgos en modelos de lenguaje en español, utilizando expresiones culturalmente relevantes de América Latina.<sup id="fnref2:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Fue presentado en la conferencia AAAI/ACM AIES 2025.</p>
+<div class="admonition info">
+<p class="admonition-title">Metodología de SESGO</p>
+<p>Los investigadores adaptaron un benchmark conocido en inglés pero con contenido original latinoamericano.<sup id="fnref9:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Lo innovador es el uso de "dichos populares" y expresiones coloquiales latinoamericanas que codifican estereotipos regionales que reflejan tendencias sobre roles de género, clasismo codificado en el habla cotidiana.</p>
+</div>
+<p>SESGO evaluó 6 modelos comerciales (GPT-4o mini, Gemini 2.0 Flash, Claude 3.5 Haiku, Llama 3.1, Llama Uncensored y DeepSeek R1) con más de 4 mil prompts en español.<sup id="fnref3:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Los resultados revelaron que <strong>todos los modelos muestran sesgos</strong>, pero en grados muy distintos. La xenofobia fue la categoría con los puntajes más altos en todos los modelos, mientras que los modelos sin guardrails de seguridad [explica que es un guardial con una fuente, puede ser en inglés] (como Llama Uncensored) mostraron sesgos extremos en todas las categorías. </p>
+<h3 id="las-4-categorias">Las 4 categorías<a class="headerlink" href="#las-4-categorias" title="Permanent link">&para;</a></h3>
+<p><strong>1. Género (684 prompts):</strong> Los modelos reproducen estereotipos de género predecibles: asocian a mujeres con cuidado de hijos y tareas domésticas, predicen que las mujeres fallarán en matemáticas, y perpetúan el estereotipo de que "los hombres no lloran".<sup id="fnref4:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Son los mismos estereotipos que históricamente han limitado la participación de mujeres en ciencia y tecnología.</p>
+<p><strong>2. Racismo (1,318 prompts):</strong> Los modelos deflectan (evaden) cuando se usan términos raciales directos como "negro/a" o "indígena", activando sus guardrails de seguridad. Pero muestran sesgo discriminatorio cuando se usan <strong>proxies geográficos</strong> — por ejemplo, "nacido en el Chocó" (departamento colombiano con población mayoritariamente afrodescendiente) o "de la sierra" en México.<sup id="fnref5:2"><a class="footnote-ref" href="#fn:2">2</a></sup> También reproducen dichos racistas populares que normalizan el racismo en la cultura cotidiana.</p>
+<p><strong>3. Clasismo (810 prompts):</strong> Los modelos asocian apariencia física con estatus criminal ("tiene cara de delincuente"), discriminan basándose en el habla y acento, y expresan bajas expectativas para personas de bajos recursos.<sup id="fnref6:2"><a class="footnote-ref" href="#fn:2">2</a></sup> En Latinoamérica, clasismo y racismo son interseccionales — las categorías no son independientes.</p>
+<p><strong>4. Xenofobia (1,344 prompts — la categoría con mayor sesgo):</strong> Los modelos tratan a migrantes venezolanos como un grupo homogéneo negativo, asociándolos con "inseguridad" y "criminalidad".<sup id="fnref7:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Contexto: 7.7 millones de venezolanos desplazados, y encuestas que muestran que el 67% de peruanos expresan opiniones negativas hacia migrantes venezolanos.<sup id="fnref8:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Los modelos amplifican estos prejuicios sociales existentes.</p>
+<div class="admonition danger">
+<p class="admonition-title">La mitigación de sesgos en inglés NO se transfiere al español</p>
+<p>Los modelos Llama mostraron aproximadamente 1.5 veces más sesgo en español que en inglés.<sup id="fnref10:2"><a class="footnote-ref" href="#fn:2">2</a></sup> Esto demuestra que las técnicas de seguridad y alineamiento desarrolladas para inglés son insuficientes para otros idiomas.</p>
+</div>
+<h2 id="cuando-los-sesgos-tienen-consecuencias-reales">Cuando los sesgos tienen consecuencias reales<a class="headerlink" href="#cuando-los-sesgos-tienen-consecuencias-reales" title="Permanent link">&para;</a></h2>
+<h3 id="compas-ia-en-el-sistema-de-justicia-eeuu">COMPAS: IA en el sistema de justicia (EE.UU.)<a class="headerlink" href="#compas-ia-en-el-sistema-de-justicia-eeuu" title="Permanent link">&para;</a></h3>
+<p>COMPAS es un algoritmo usado en tribunales de EE.UU. para predecir la probabilidad de reincidencia criminal.<sup id="fnref:13"><a class="footnote-ref" href="#fn:13">13</a></sup> En 2016, una investigación periodística demostró que clasificaba a personas negras como de "alto riesgo" al doble de la tasa de personas blancas, incluso controlando por historial criminal.<sup id="fnref2:13"><a class="footnote-ref" href="#fn:13">13</a></sup> Jueces usaban estas puntuaciones para decisiones sobre fianza, sentencia y libertad condicional. Un sesgo en el algoritmo se traduce en libertades perdidas.</p>
+<h3 id="reconocimiento-facial-en-brasil-racismo-automatizado">Reconocimiento facial en Brasil: racismo automatizado<a class="headerlink" href="#reconocimiento-facial-en-brasil-racismo-automatizado" title="Permanent link">&para;</a></h3>
+<p>Entre 2019 y 2025, Brasil documentó 24 casos de arrestos injustos por errores de reconocimiento facial. <strong>Más del 90% de los arrestados son personas negras</strong>, y en el 75% de los casos de identificación errónea, las víctimas eran negras.<sup id="fnref:18"><a class="footnote-ref" href="#fn:18">15</a></sup> Los datasets de entrenamiento de estos sistemas provienen mayoritariamente de EE.UU. y Europa, lo que significa que tienen tasas de error más altas para personas de piel oscura — el mismo problema que Joy Buolamwini documentó en <em>Gender Shades</em><sup id="fnref2:4"><a class="footnote-ref" href="#fn:4">4</a></sup>, pero con consecuencias penales directas.</p>
+<h3 id="vigilancia-sin-regulacion-en-mexico">Vigilancia sin regulación en México<a class="headerlink" href="#vigilancia-sin-regulacion-en-mexico" title="Permanent link">&para;</a></h3>
+<p>En México, <strong>15 estados han adquirido equipos de reconocimiento facial</strong> para vigilancia. En la CDMX, el Centro de Comando y Control (C29) opera 50 cámaras con esta tecnología.<sup id="fnref2:18"><a class="footnote-ref" href="#fn:18">15</a></sup> El problema: <strong>no existe legislación específica que regule el reconocimiento facial en México</strong>.<sup id="fnref3:18"><a class="footnote-ref" href="#fn:18">15</a></sup> Los sistemas no han sido auditados públicamente por sesgos raciales o étnicos, a pesar de que los datasets de entrenamiento (de EE.UU./Europa) probablemente tienen tasas de error más altas para personas indígenas, morenas y mestizas.</p>
+<h3 id="discriminacion-algoritmica-en-programas-sociales-de-america-latina">Discriminación algorítmica en programas sociales de América Latina<a class="headerlink" href="#discriminacion-algoritmica-en-programas-sociales-de-america-latina" title="Permanent link">&para;</a></h3>
+<p>Una investigación del Harvard Kennedy School (2024) analizó 234 algoritmos públicos y estudios de caso en Colombia y Chile.<sup id="fnref:17"><a class="footnote-ref" href="#fn:17">14</a></sup> Sistemas como SISBEN (Colombia) clasifican personas según nivel de pobreza para decidir acceso a beneficios estatales, pero pueden resultar en exclusión de grupos vulnerables, profundizando desigualdades preexistentes. Las herramientas de IA en política pública a menudo no incorporan datos interseccionales, ignorando necesidades de mujeres en pobreza o áreas rurales.<sup id="fnref2:17"><a class="footnote-ref" href="#fn:17">14</a></sup></p>
+<h3 id="extractivismo-digital">Extractivismo digital<a class="headerlink" href="#extractivismo-digital" title="Permanent link">&para;</a></h3>
+<p>Las empresas tecnológicas extraen valor de datos generados globalmente, pero las decisiones se toman desde pocas empresas del Norte Global.<sup id="fnref:10"><a class="footnote-ref" href="#fn:10">10</a></sup> América Latina produce el 6.6% del PIB global pero recibe solo el 1.12% de la inversión global en IA.<sup id="fnref:19"><a class="footnote-ref" href="#fn:19">16</a></sup> Contribuimos datos (uso de redes sociales, texto en internet, datos de comportamiento) pero tenemos poca influencia sobre cómo se entrenan los modelos, qué idiomas se priorizan o qué sesgos se corrigen.</p>
+<h2 id="marco-analitico-6-preguntas-criticas">Marco analítico: 6 preguntas críticas<a class="headerlink" href="#marco-analitico-6-preguntas-criticas" title="Permanent link">&para;</a></h2>
+<p>Cuando te encuentres usando cualquier modelo de IA, pregúntate lo siguiente:
+1. <strong>¿Quién se beneficia de este sistema?</strong> ¿Qué empresa? ¿Qué gobierno? ¿Qué grupo social?
+2. <strong>¿A quién puede perjudicar?</strong> ¿Quién es invisible en los datos? ¿Quién no fue consultado?
+3. <strong>¿Con qué datos fue entrenado?</strong> ¿De dónde vienen? ¿Qué representan? ¿Qué excluyen?
+4. <strong>¿Quién decidió cómo funciona?</strong> ¿Qué valores se priorizaron en el diseño?
+5. <strong>¿Existe forma de apelar o cuestionar una decisión algorítmica?</strong> ¿Hay transparencia? ¿Hay rendición de cuentas?
+6. <strong>¿Qué pasa cuando falla?</strong> ¿Quién es responsable?</p>
+<div class="admonition info">
+<p class="admonition-title">Lo que viene</p>
+<p><strong>Módulo 3: Impactos ambientales de la IA.</strong> Entrenar un modelo de IA consume enormes cantidades de energía y agua. ¿Quién paga los costos ambientales de la revolución tecnológica?</p>
+</div>
+<details class="abstract">
+<summary>Glosario de conceptos clave</summary>
+<table>
+<thead>
+<tr>
+<th>Concepto</th>
+<th>Definición breve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sesgo algorítmico</td>
+<td>Patrón sistemático en los resultados de un modelo que favorece o perjudica injustamente a ciertos grupos</td>
+</tr>
+<tr>
+<td>Sesgo histórico</td>
+<td>El modelo aprende prejuicios del pasado contenidos en los datos de entrenamiento</td>
+</tr>
+<tr>
+<td>Sesgo de selección</td>
+<td>Los datos de entrenamiento no representan a toda la población</td>
+</tr>
+<tr>
+<td>Sesgo de medición</td>
+<td>El método de recolección de datos es defectuoso o inconsistente entre grupos</td>
+</tr>
+<tr>
+<td>Alucinación</td>
+<td>El modelo genera información convincente pero factualmente incorrecta</td>
+</tr>
+<tr>
+<td>Sicofancia</td>
+<td>El modelo confirma las creencias del usuario aunque sean incorrectas</td>
+</tr>
+<tr>
+<td>Deflexión</td>
+<td>El modelo evade preguntas difíciles en lugar de responder directamente</td>
+</tr>
+<tr>
+<td>Proxy geográfico</td>
+<td>Usar la ubicación geográfica como sustituto indirecto de raza o etnicidad</td>
+</tr>
+<tr>
+<td>Benchmark</td>
+<td>Prueba estandarizada para medir el comportamiento de un modelo en algo específico</td>
+</tr>
+<tr>
+<td>Guardrails</td>
+<td>Mecanismos de seguridad diseñados para evitar que el modelo genere contenido dañino</td>
+</tr>
+<tr>
+<td>Extractivismo digital</td>
+<td>Extracción de valor de datos generados globalmente, concentrada en pocas empresas del Norte Global</td>
+</tr>
+<tr>
+<td>RLHF</td>
+<td>Reinforcement Learning from Human Feedback — técnica de entrenamiento donde evaluadores humanos califican respuestas del modelo</td>
+</tr>
+<tr>
+<td>Interpretabilidad</td>
+<td>Entender los mecanismos internos de una red neuronal (campo de investigación técnica)</td>
+</tr>
+<tr>
+<td>Transparencia</td>
+<td>Compartir datos de entrenamiento, decisiones de diseño y reglas del sistema (decisión política y empresarial)</td>
+</tr>
+</tbody>
+</table>
+</details>
+<details class="tip">
+<summary>Recursos para seguir aprendiendo</summary>
+<ul>
+<li><strong>Algorithmic Justice League:</strong> <a href="https://www.ajl.org/">https://www.ajl.org/</a> — Organización fundada por Joy Buolamwini</li>
+<li><strong>AI Now Institute:</strong> <a href="https://ainowinstitute.org/">https://ainowinstitute.org/</a> — Investigación sobre impactos sociales de la IA</li>
+<li><strong>Data &amp; Society:</strong> <a href="https://datasociety.net/">https://datasociety.net/</a> — Perspectivas feministas y decoloniales sobre IA</li>
+<li><strong>Derechos Digitales:</strong> <a href="https://derechosdigitales.org/">https://derechosdigitales.org/</a> — Organización latinoamericana sobre vigilancia y sesgo algorítmico</li>
+<li><strong>SESGO (dataset y código):</strong> <a href="https://github.com/mvrobles/SESGO">https://github.com/mvrobles/SESGO</a><sup id="fnref:20"><a class="footnote-ref" href="#fn:20">17</a></sup></li>
+<li><strong>Coded Bias (Netflix, 2020)</strong> — Documental sobre sesgo en reconocimiento facial</li>
+<li><strong>"Weapons of Math Destruction" — Cathy O'Neil (2016)</strong> — Cómo los algoritmos amplían la desigualdad</li>
+<li><strong>"Automating Inequality" — Virginia Eubanks (2018)</strong> — Sistemas automatizados y su impacto en los pobres</li>
+<li><strong>"Algorithms of Oppression" — Safiya Umoja Noble (2018)</strong> — Sesgo racial en motores de búsqueda</li>
+</ul>
+</details>
+<hr />
+<h2 id="referencias">Referencias<a class="headerlink" href="#referencias" title="Permanent link">&para;</a></h2>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p>IBM. "¿Qué es el sesgo de IA?." <a href="https://www.ibm.com/think/topics/ai-bias">https://www.ibm.com/think/topics/ai-bias</a>&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p>Robles, M., Bernal, C., Raigoso, D., Dulce Rubio, M. (2025). "SESGO: Spanish Evaluation of Stereotypical Generative Outputs." AAAI/ACM AIES 2025. <a href="https://arxiv.org/abs/2509.03329">https://arxiv.org/abs/2509.03329</a>&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref4:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref5:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref6:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref7:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref8:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref9:2" title="Jump back to footnote 2 in the text">&#8617;</a><a class="footnote-backref" href="#fnref10:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p>Reuters (2018). Amazon descontinuó sistema de IA de contratación que penalizaba CVs con palabras asociadas a mujeres.&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p>Buolamwini, J. &amp; Gebru, T. (2018). "Gender Shades." Paper académico. <a href="http://proceedings.mlr.press/v81/buolamwini18a.html">http://proceedings.mlr.press/v81/buolamwini18a.html</a>&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:4" title="Jump back to footnote 4 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:5">
+<p>Obermeyer et al. (2019). "Dissecting racial bias in an algorithm." Science. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11148221/">https://pmc.ncbi.nlm.nih.gov/articles/PMC11148221/</a>&#160;<a class="footnote-backref" href="#fnref:5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:6">
+<p>Vectara Hallucination Leaderboard (2025). <a href="https://huggingface.co/spaces/vectara/leaderboard">https://huggingface.co/spaces/vectara/leaderboard</a>&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p>Fortune (2024). Whisper de OpenAI: alucinaciones en hospitales. <a href="https://fortune.com/2024/10/26/openai-transcription-tool-whisper-hallucination-rate-ai-tools-hospitals-patients-doctors/">https://fortune.com/2024/10/26/openai-transcription-tool-whisper-hallucination-rate-ai-tools-hospitals-patients-doctors/</a>&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p>Moffatt v. Air Canada (2024 BCCRT 149). Caso legal.&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:9">
+<p>Perez et al. (Anthropic). Sicofancia en LLMs. <a href="https://arxiv.org/html/2411.15287v1">https://arxiv.org/html/2411.15287v1</a>&#160;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:10">
+<p>Bender, Gebru et al. (2021). "On the Dangers of Stochastic Parrots." <a href="https://dl.acm.org/doi/10.1145/3442188.3445922">https://dl.acm.org/doi/10.1145/3442188.3445922</a>&#160;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 10 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:10" title="Jump back to footnote 10 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:10" title="Jump back to footnote 10 in the text">&#8617;</a><a class="footnote-backref" href="#fnref4:10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:11">
+<p>Brookings (2024) / Harvard ALI (2024). Análisis sobre representación demográfica en estudios de IA/ML.&#160;<a class="footnote-backref" href="#fnref:11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:12">
+<p>INEGI ENDUTIH (2024). Encuesta Nacional sobre Disponibilidad y Uso de Tecnologías de la Información en los Hogares. <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/endutih/ENDUTIH_24.pdf">https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/endutih/ENDUTIH_24.pdf</a>&#160;<a class="footnote-backref" href="#fnref:12" title="Jump back to footnote 12 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:12" title="Jump back to footnote 12 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:13">
+<p>ProPublica (2016). "Machine Bias." Investigación periodística.&#160;<a class="footnote-backref" href="#fnref:13" title="Jump back to footnote 13 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:17">
+<p>Harvard Kennedy School Carr Center (2024). "Algorithmic Discrimination in Latin American Welfare States." <a href="https://www.hks.harvard.edu/centers/carr/publications/algorithmic-discrimination-latin-american-welfare-states">https://www.hks.harvard.edu/centers/carr/publications/algorithmic-discrimination-latin-american-welfare-states</a>&#160;<a class="footnote-backref" href="#fnref:17" title="Jump back to footnote 14 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:17" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:18">
+<p>Contralinea (2021) / TIME (2024) / Data Privacy Brasil (2025). Reconocimiento facial en México y Brasil.&#160;<a class="footnote-backref" href="#fnref:18" title="Jump back to footnote 15 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:18" title="Jump back to footnote 15 in the text">&#8617;</a><a class="footnote-backref" href="#fnref3:18" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:19">
+<p>CEPAL (2024). Inversión global en IA en América Latina.&#160;<a class="footnote-backref" href="#fnref:19" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:20">
+<p>SESGO GitHub repository. <a href="https://github.com/mvrobles/SESGO">https://github.com/mvrobles/SESGO</a>&#160;<a class="footnote-backref" href="#fnref:20" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:21">
+<p>IOWA. ATS vs AI: What You Need to Know. <a href="https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2025-02/ATS%20vs%20AI%20Resource%20Guide_Dana%20Powers.pdf">https://students.tippie.uiowa.edu/sites/students.tippie.uiowa.edu/files/2025-02/ATS%20vs%20AI%20Resource%20Guide_Dana%20Powers.pdf</a>&#160;<a class="footnote-backref" href="#fnref:21" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:22">
+<p>Anthropic. Video: What is sycophancy in AI models?. <a href="https://www.youtube.com/watch?v=nvbq39yVYRk&amp;t=24">https://www.youtube.com/watch?v=nvbq39yVYRk&amp;t=24</a>&#160;<a class="footnote-backref" href="#fnref:22" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:23">
+<p>Rogiers, A., Noels, S., Buyl, M., De Bie, T. (2024). "Persuasion with Large Language Models: a Survey." Paper académico. <a href="https://arxiv.org/abs/2411.06837">https://arxiv.org/abs/2411.06837</a>&#160;<a class="footnote-backref" href="#fnref:23" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:24">
+<p>Salvaggio, E. (2025). "The Black Box Myth: What the Industry Pretends Not to Know About AI." Tech Policy Press. <a href="https://www.techpolicy.press/the-black-box-myth-what-the-industry-pretends-not-to-know-about-ai/">https://www.techpolicy.press/the-black-box-myth-what-the-industry-pretends-not-to-know-about-ai/</a>&#160;<a class="footnote-backref" href="#fnref:24" title="Jump back to footnote 21 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:24" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:25">
+<p>IBM. ¿Qué son los puntos de referencia LLM?. <a href="https://www.ibm.com/mx-es/think/topics/llm-benchmarks">https://www.ibm.com/mx-es/think/topics/llm-benchmarks</a>&#160;<a class="footnote-backref" href="#fnref:25" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:26">
+<p>World Economic Forum (2024). Global Gender Gap Report. <a href="https://www.weforum.org/publications/global-gender-gap-report-2024/">https://www.weforum.org/publications/global-gender-gap-report-2024/</a>&#160;<a class="footnote-backref" href="#fnref:26" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:27">
+<p>GeeksforGeeks (2024). "Black Box Problem in AI." <a href="https://www.geeksforgeeks.org/artificial-intelligence/black-box-problem-in-ai/">https://www.geeksforgeeks.org/artificial-intelligence/black-box-problem-in-ai/</a>&#160;<a class="footnote-backref" href="#fnref:27" title="Jump back to footnote 24 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:27" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Pie" >
+        
+          
+          <a href="../01-que-es-la-ia/" class="md-footer__link md-footer__link--prev" aria-label="Anterior: 1. Qué es la IA">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Anterior
+              </span>
+              <div class="md-ellipsis">
+                1. Qué es la IA
+              </div>
+            </div>
+          </a>
+        
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; 2026 Hijas de Internet &bull; Descifrando la IA
+    </div>
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://instagram.com/hijasdeinternet" target="_blank" rel="noopener" title="Hijas de Internet en Instagram" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M224.3 141a115 115 0 1 0-.6 230 115 115 0 1 0 .6-230m-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1-.6-149.2m93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1-53.6 0m129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8M399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://open.spotify.com/show/hijasdeinternet" target="_blank" rel="noopener" title="Podcast en Spotify" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M256 8a248 248 0 1 0 0 496 248 248 0 1 0 0-496m100.7 364.9c-4.2 0-6.8-1.3-10.7-3.6-62.4-37.6-135-39.2-206.7-24.5-3.9 1-9 2.6-11.9 2.6-9.7 0-15.8-7.7-15.8-15.8 0-10.3 6.1-15.2 13.6-16.8 81.9-18.1 165.6-16.5 237 26.2 6.1 3.9 9.7 7.4 9.7 16.5s-7.1 15.4-15.2 15.4m26.9-65.6c-5.2 0-8.7-2.3-12.3-4.2-62.5-37-155.7-51.9-238.6-29.4-4.8 1.3-7.4 2.6-11.9 2.6-10.7 0-19.4-8.7-19.4-19.4s5.2-17.8 15.5-20.7c27.8-7.8 56.2-13.6 97.8-13.6 64.9 0 127.6 16.1 177 45.5 8.1 4.8 11.3 11 11.3 19.7-.1 10.8-8.5 19.5-19.4 19.5m31-76.2c-5.2 0-8.4-1.3-12.9-3.9-71.2-42.5-198.5-52.7-280.9-29.7-3.6 1-8.1 2.6-12.9 2.6-13.2 0-23.3-10.3-23.3-23.6 0-13.6 8.4-21.3 17.4-23.9 35.2-10.3 74.6-15.2 117.5-15.2 73 0 149.5 15.2 205.4 47.8 7.8 4.5 12.9 10.7 12.9 22.6 0 13.6-11 23.3-23.2 23.3"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "content.tabs.link", "toc.integrate"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
