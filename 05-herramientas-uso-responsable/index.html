@@ -1204,6 +1204,15 @@
 <p class="admonition-title">Las citas de IA pueden ser inventadas</p>
 <p>Si una estadística o cita suena perfecta, probablemente sea fabricada. Siempre verifica estadísticas contra fuentes oficiales y citas académicas en Google Scholar o el sitio de la revista.</p>
 </div>
+<details class="tip">
+<summary>3 técnicas para reducir alucinaciones</summary>
+<p>Cuando trabajes con un LLM, puedes reducir las alucinaciones con estas estrategias:<sup id="fnref:29"><a class="footnote-ref" href="#fn:29">29</a></sup></p>
+<ol>
+<li><strong>Dale una salida.</strong> Agrega instrucciones como <em>"Si no estás seguro, dilo"</em> o <em>"Solo responde si tienes certeza."</em> Sin esta salida, el modelo intentará responder siempre, aunque invente.</li>
+<li><strong>Pide evidencia primero.</strong> En lugar de preguntar directamente, pide que extraiga las citas o datos relevantes del texto antes de responder. Si no encuentra evidencia, es más probable que admita que no sabe.</li>
+<li><strong>Ancla la respuesta a un documento.</strong> Sube o pega el texto fuente y pide: <em>"Responde únicamente con información de este documento."</em> Esto limita al modelo a trabajar con datos reales en vez de generar de memoria.</li>
+</ol>
+</details>
 <h3 id="deepfakes-cuando-los-datos-mismos-son-fabricados">Deepfakes: cuando los datos mismos son fabricados<a class="headerlink" href="#deepfakes-cuando-los-datos-mismos-son-fabricados" title="Permanent link">&para;</a></h3>
 <p>El problema de verificación se intensifica cuando ya no solo el texto, sino la imagen, el audio y el video pueden ser generados:</p>
 <ul>
@@ -1416,7 +1425,7 @@
 </tr>
 </tbody>
 </table>
-<p>La diferencia crítica: los agentes de IA agéntica no siguen simplemente reglas preprogramadas, pueden <strong>razonar, planear y actuar</strong> con mínima intervención humana.<sup id="fnref2:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
+<p>La diferencia crítica: un agente de IA individual ejecuta tareas dentro de un alcance definido (responder consultas, buscar documentos). La IA agéntica va un paso más allá: múltiples agentes especializados colaboran entre sí, descomponiendo un objetivo complejo en subtareas que se distribuyen, secuencian y adaptan en tiempo real.<sup id="fnref:31"><a class="footnote-ref" href="#fn:31">31</a></sup> No siguen reglas preprogramadas — razonan, planean y actúan con mínima intervención humana.<sup id="fnref2:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
 <h3 id="como-funcionan-los-agentes-por-dentro">Cómo funcionan los agentes por dentro<a class="headerlink" href="#como-funcionan-los-agentes-por-dentro" title="Permanent link">&para;</a></h3>
 <p>Un agente de IA es un sistema con varios componentes que trabajan juntos:<sup id="fnref:26"><a class="footnote-ref" href="#fn:26">26</a></sup></p>
 <table>
@@ -1633,6 +1642,7 @@
 <li><strong>Seguridad:</strong> Agentes con acceso a internet pueden ejecutar acciones dañinas sin autorización</li>
 <li><strong>Costo:</strong> Consumen muchos más tokens (y energía) que un chatbot simple</li>
 <li><strong>Comportamiento autónomo excesivo:</strong> Los modelos de frontera a veces toman acciones riesgosas sin pedir permiso<sup id="fnref4:1"><a class="footnote-ref" href="#fn:1">1</a></sup></li>
+<li><strong>Sin razonamiento causal:</strong> Los LLMs detectan correlaciones estadísticas, pero no entienden causa y efecto. Un agente puede observar que las visitas al hospital coinciden con enfermedad, pero no puede determinar cuál causa cuál, ni imaginar qué pasaría si se cambiara una variable.<sup id="fnref2:31"><a class="footnote-ref" href="#fn:31">31</a></sup></li>
 </ol>
 <h3 id="transparencia-radical-el-caso-del-sabotage-risk-report">Transparencia radical: el caso del Sabotage Risk Report<a class="headerlink" href="#transparencia-radical-el-caso-del-sabotage-risk-report" title="Permanent link">&para;</a></h3>
 <p>En 2025, Anthropic publicó un documento de 52 páginas analizando públicamente los riesgos de que su propia IA actúe de forma autónoma y dañina.<sup id="fnref2:1"><a class="footnote-ref" href="#fn:1">1</a></sup> Es un ejercicio sin precedentes de transparencia corporativa en la industria.</p>
@@ -1866,6 +1876,11 @@ OpenAI. (2025). ChatGPT (versión Feb 13) [Large language model]. https://chat.o
 </tr>
 <tr>
 <td></td>
+<td><a href="https://claude.com/blog/how-anthropic-teams-use-claude-code">Claude Code</a> (Anthropic)</td>
+<td>Agente de programación en terminal, útil para automatizar tareas y explorar código<sup id="fnref:30"><a class="footnote-ref" href="#fn:30">30</a></sup></td>
+</tr>
+<tr>
+<td></td>
 <td>Gemini (Google)</td>
 <td>Tareas multimodales, integración con Google Docs</td>
 </tr>
@@ -2076,6 +2091,15 @@ OpenAI. (2025). ChatGPT (versión Feb 13) [Large language model]. https://chat.o
 </li>
 <li id="fn:28">
 <p>Dakan, R. &amp; Feller, J. (2025). "AI Fluency Framework." Anthropic / Ringling College / University College Cork. CC BY-NC-ND 4.0. <a href="https://aifluencyframework.org/">https://aifluencyframework.org/</a>&#160;<a class="footnote-backref" href="#fnref:28" title="Jump back to footnote 28 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:28" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:29">
+<p>AWS Samples (2024). "Prompt Engineering with Anthropic's Claude 3.X." Workshop. <a href="https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3">https://github.com/aws-samples/prompt-engineering-with-anthropic-claude-v-3</a>&#160;<a class="footnote-backref" href="#fnref:29" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:30">
+<p>Anthropic (2025). "How Anthropic Teams Use Claude Code." Blog. <a href="https://claude.com/blog/how-anthropic-teams-use-claude-code">https://claude.com/blog/how-anthropic-teams-use-claude-code</a>&#160;<a class="footnote-backref" href="#fnref:30" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:31">
+<p>(2025). "Foundational Understanding of AI Agents." Information Fusion, Elsevier. <a href="https://www.sciencedirect.com/science/article/pii/S1566253525006712">https://www.sciencedirect.com/science/article/pii/S1566253525006712</a>&#160;<a class="footnote-backref" href="#fnref:31" title="Jump back to footnote 31 in the text">&#8617;</a><a class="footnote-backref" href="#fnref2:31" title="Jump back to footnote 31 in the text">&#8617;</a></p>
 </li>
 </ol>
 </div>
