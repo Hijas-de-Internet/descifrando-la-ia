@@ -18,7 +18,7 @@ La inteligencia artificial es el desarrollo de sistemas informáticos capaces de
 
 ## ¿Qué es el aprendizaje automático (Machine Learning)?
 
-El **aprendizaje automático (*Machine Learning*)** es la principal tecnología detrás de lo que conocemos como Inteligencia Artificial. En realidad es una rama de las ciencias de la computación que **busca desarrollar algoritmos que aprenden de datos sin programación explícita**[^5]. Para que este proceso ocurra, necesitamos combinar varios elementos principales:
+El **aprendizaje automático (*Machine Learning*)** es la principal tecnología detrás de lo que conocemos como Inteligencia Artificial. En realidad es una rama de las ciencias de la computación que **busca desarrollar algoritmos que aprenden de datos sin programación explícita**[^5]. *Los sistemas de IA usan poder de cómputo para ejecutar algoritmos que aprenden de datos.* Esos tres componentes —**datos, algoritmos y poder de cómputo**— son lo que el investigador Ben Buchanan llama **la tríada de la IA**.[^33] Cualquier sistema de aprendizaje automático combina los siguientes elementos principales:
 ### Datos (la materia prima)
 Un modelo de aprendizaje automático necesita miles o millones de ejemplos para aprender. [^6] Para entrenar un modelo que aprenda a reconocer gatos, se necesitan miles de fotos de gatos. Aquí es importante preguntarnos, ¿quién genera estos datos? ¿quién los sistematiza? ¿qué historias se cuentan a partir de ellos? 
 
@@ -29,6 +29,9 @@ Un modelo de aprendizaje automático necesita miles o millones de ejemplos para 
 
 ### Algoritmos (la receta)
 Un algoritmo es un conjunto de reglas matemáticas que le dice al modelo cómo procesar datos y encontrar patrones [^7]. En la programación tradicional, los humanos escribimos instrucciones explícitas (si pasa A, haz B). El aprendizaje automático cambia esto: en lugar de darle las reglas a la computadora, le damos datos y dejamos que los algoritmos descubran los patrones por sí mismos para realizar predicciones o tomar decisiones sin ser programados para cada escenario específico.[^8]
+
+### Poder de cómputo (el motor)
+Entrenar un modelo implica hacer una cantidad enorme de cálculos matemáticos, y para eso se necesita hardware especializado, sobre todo las **GPUs** (unidades de procesamiento gráfico). Es el componente más invisibilizado de la tríada, pero también uno de los más decisivos: entre 2012 y 2018, el poder de cómputo usado para entrenar los modelos más avanzados creció por un factor de **300,000**.[^33]
 
 ### Entrenamiento (la práctica)
 Así como una persona aprende con la práctica, un modelo prueba una y otra vez con los datos, ajustándose cuando se equivoca. [^12]  Durante el entrenamiento, el modelo ajusta millones de parámetros internos (llamados "pesos") hasta minimizar sus errores. El tipo de entrenamiento depende del algoritmo: 
@@ -129,7 +132,7 @@ La IA agéntica se refiere a **sistemas de IA que actúan de manera autónoma** 
 
 La IA tiene más de **70 años de historia.** A lo largo de ese camino hubo "inviernos", periodos donde se prometió demasiado y la tecnología no cumplió. Ese patrón se repite hoy, la IA generativa y agéntica genera enormes expectativas, pero también riesgos reales que es importante entender.
 
-Lo que habilitó la IA moderna fue una combinación de tres factores que el investigador Ben Buchanan bautizó como **la tríada de la IA**: **datos, algoritmos y poder de cómputo**.[^33] De hecho, una sola frase resume el aprendizaje automático moderno: *los sistemas de IA usan poder de cómputo para ejecutar algoritmos que aprenden de datos*. Los tres elementos son imprescindibles, y su peso relativo cambia con cada avance tecnológico: la IA moderna despegó gracias a más datos disponibles, mejores algoritmos (especialmente los Transformers) y un poder de cómputo (GPUs) mucho mayor. Pero entender *cómo* funciona la IA es solo el primer paso. Las preguntas más importantes son: **¿para quién funciona? ¿a quién deja fuera? ¿qué sesgos reproduce?**
+Lo que habilitó la IA moderna fue el avance simultáneo de los tres componentes de la tríada: más datos disponibles, un poder de cómputo (GPUs) mucho mayor y mejores algoritmos (especialmente los Transformers). Su peso relativo cambia con cada avance tecnológico. Pero entender *cómo* funciona la IA es solo el primer paso. Las preguntas más importantes son: **¿para quién funciona? ¿a quién deja fuera? ¿qué sesgos reproduce?**
 
 Los modelos de IA aprenden de datos que reflejan las desigualdades del mundo real. Si un modelo se entrena con datos que sobrerrepresentan a ciertos grupos y subrrepresentan a otros, sus predicciones reproducirán esas mismas desigualdades. En el siguiente módulo exploraremos los **sesgos algorítmicos**: cómo se originan, cómo afectan a comunidades en América Latina, y qué podemos hacer al respecto.
 
