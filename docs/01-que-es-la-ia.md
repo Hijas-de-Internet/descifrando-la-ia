@@ -129,7 +129,7 @@ La IA agéntica se refiere a **sistemas de IA que actúan de manera autónoma** 
 
 La IA tiene más de **70 años de historia.** A lo largo de ese camino hubo "inviernos", periodos donde se prometió demasiado y la tecnología no cumplió. Ese patrón se repite hoy, la IA generativa y agéntica genera enormes expectativas, pero también riesgos reales que es importante entender.
 
-Lo que habilitó la IA moderna fue una combinación de tres factores: más datos disponibles, más poder de cómputo (GPUs) y mejores algoritmos (especialmente los Transformers). Pero entender *cómo* funciona la IA es solo el primer paso. Las preguntas más importantes son: **¿para quién funciona? ¿a quién deja fuera? ¿qué sesgos reproduce?**
+Lo que habilitó la IA moderna fue una combinación de tres factores que el investigador Ben Buchanan bautizó como **la tríada de la IA**: **datos, algoritmos y poder de cómputo**.[^33] De hecho, una sola frase resume el aprendizaje automático moderno: *los sistemas de IA usan poder de cómputo para ejecutar algoritmos que aprenden de datos*. Los tres elementos son imprescindibles, y su peso relativo cambia con cada avance tecnológico: la IA moderna despegó gracias a más datos disponibles, mejores algoritmos (especialmente los Transformers) y un poder de cómputo (GPUs) mucho mayor. Pero entender *cómo* funciona la IA es solo el primer paso. Las preguntas más importantes son: **¿para quién funciona? ¿a quién deja fuera? ¿qué sesgos reproduce?**
 
 Los modelos de IA aprenden de datos que reflejan las desigualdades del mundo real. Si un modelo se entrena con datos que sobrerrepresentan a ciertos grupos y subrrepresentan a otros, sus predicciones reproducirán esas mismas desigualdades. En el siguiente módulo exploraremos los **sesgos algorítmicos**: cómo se originan, cómo afectan a comunidades en América Latina, y qué podemos hacer al respecto.
 
@@ -230,3 +230,4 @@ Los modelos de IA aprenden de datos que reflejan las desigualdades del mundo rea
 [^30]: Google Cloud. "*What is an AI agent*?. <https://cloud.google.com/discover/what-are-ai-agents?hl=en>
 [^31]: Jay Alammar. "*The Illustrated Transformer*. <https://jalammar.github.io/illustrated-transformer/#:~:text=As%20the%20model%20processes%20each,one%20we're%20currently%20processing.>
 [^32]: IBM. ¿Qué es la alineación de la IA?. <https://www.ibm.com/mx-es/think/topics/ai-alignment>
+[^33]: Buchanan, Ben (2020). "*The AI Triad and What It Means for National Security Strategy*". Center for Security and Emerging Technology (CSET), Georgetown University. <https://cset.georgetown.edu/publication/the-ai-triad-and-what-it-means-for-national-security-strategy/>
